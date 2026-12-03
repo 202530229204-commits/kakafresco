@@ -2,9 +2,6 @@ const URL = "https://ppsdpiaqrodnxmxmddmq.supabase.co";
 
 const KEY = "sb_publishable_UYlV0_RPKp85__5vdIr_jA_tMcWk8Ba";
 
-const URL = "https://vyfncpcxqfcusdympvej.supabase.co";
-const KEY = "sb_publishable_D63BdC1J4LS6sqr48Li58g_n2L_wnZp";
-
 // CADASTRAR PRODUTO NO SUPABASE
 document.getElementById("formProduto").addEventListener("submit", salvar);
 
